@@ -1,0 +1,12 @@
+{
+  "type": "send_sms",
+  "payload": {
+    "id": "6bd85c65-2a4c-4708-b220-d896df9dfad4",
+    "user_id": "db9cdd1a-5ec9-475c-8240-b96c1a090d2e",
+    "plan_id": "e47cab3c-229f-4f80-a726-21fde8006f51",
+    "created_at": "2026-05-10 08:53:01.874706+00",
+    "phone_number": "0671110749",
+    "message": "Good morning! This is a reminder for your appointment scheduled at 10:00 AM today. Please let us know if you have any questions.",
+    "device": "6bd85c65-2a4c-4808-b220-d896df9dfad4"
+  }
+}

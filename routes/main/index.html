@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMSDarts API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #3cc037;
+        --color-primary-hover: oklch(62.7% 0.194 149.214);
+        --color-text: var(--text);
+        --color-text-secondary: var(--text-secondary);
+        --color-background: var(--background);
+        --color-surface: var(--surface);
+        --color-surface-secondary: var(--surface-secondary);
+        --font-montserrat: "Montserrat", sans-serif;
+        --font-playfair: "Playfair Display", serif;
+      }
+      :root {
+        --background: #1d1d1d;
+        --surface: #242424;
+        --surface-secondary: #2d2d2d;
+        --primary: #3cc037;
+        --primary-hover: oklch(62.7% 0.194 149.214);
+
+        --text: #e9e9e9;
+        --text-secondary: #a1a1a1;
+      }
+
+      * {
+        font-family: "Montserrat", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="flex h-screen w-full flex-col items-center justify-start md:justify-center pt-5 bg-background"
+  >
+    <img src="/smsdarts.png" alt="logo" class="size-20 md:size-30" />
+    <h1 class="text-3xl md:text-5xl font-black tracking-tighter text-text">SMSDarts</h1>
+    <p class="text-base text-text-secondary">
+      If you see this, the API is working.
+    </p>
+    <div
+      class="w-full max-w-7xl rounded-lg flex flex-col md:flex-row justify-center items-center gap-5 md:gap-10 p-3 px-10 md:p-5 my-5"
+    >
+      <a
+        href="https://smsdarts.com"
+        class="w-full md:w-1/4 group bg-surface flex flex-row md:flex-col items-center justify-start md:justify-center gap-1 p-5 px-5 md:px-0 rounded-xl cursor-pointer hover:bg-surface-secondary transition-all duration-300"
+      >
+        <i class="fa-solid fa-earth-europe text-5xl md:text-7xl text-primary md:mb-3"></i>
+        <h1
+          class="text-lg md:text-xl font-bold text-text group-hover:text-primary transition-all duration-500"
+        >
+          Website
+        </h1>
+       
+      </a>
+      <a
+        href="https://docs.smsdarts.com"
+        class="w-full md:w-1/4 group bg-surface flex flex-row md:flex-col items-center justify-start md:justify-center gap-1 p-5 px-5 md:px-0 rounded-xl cursor-pointer hover:bg-surface-secondary transition-all duration-300"
+      >
+        <i class="fa-regular fa-file-code text-5xl md:text-7xl text-primary md:mb-3"></i>
+        <h1
+          class="text-lg md:text-xl font-bold text-text group-hover:text-primary transition-all duration-500"
+        >
+          Documentations
+        </h1>
+        
+      </a>
+      <a
+        href="mailto:support@smsdarts.com"
+        class="w-full md:w-1/4 group bg-surface flex flex-row md:flex-col items-center justify-start md:justify-center gap-1 p-5 px-5 md:px-0 rounded-xl cursor-pointer hover:bg-surface-secondary transition-all duration-300"
+      >
+        <i class="fa-regular fa-envelope text-5xl md:text-7xl text-primary md:mb-3"></i>
+        <h1
+          class="text-lg md:text-xl font-bold text-text group-hover:text-primary transition-all duration-500"
+        >
+          Contact Us
+        </h1>
+        
+      </a>
+    </div>
+    <div class="flex flex-col items-center justify-center gap-2">
+      <div class="mb-3 flex justify-center items-center gap-3">
+        <a href="https://x.com/smsdarts" class="group">
+          <i class="fa-brands fa-x-twitter text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+        <a href="https://github.com/smsdarts" class="group">
+          <i class="fa-brands fa-github text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+        <a href="https://linkedin.com/company/smsdarts" class="group">
+          <i class="fa-brands fa-linkedin text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+        <a href="https://facebook.com/smsdarts" class="group">
+          <i class="fa-brands fa-square-facebook text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+        <a href="https://instagram.com/smsdarts" class="group">
+          <i class="fa-brands fa-instagram text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+        <a href="https://youtube.com/smsdarts" class="group">
+          <i class="fa-brands fa-youtube text-2xl text-text-secondary group-hover:text-primary transition-all duration-500"></i>
+        </a>
+      </div>
+      <div class="flex flex-col items-center justify-center gap-2">
+        <p class="text-base text-text-secondary">
+          SMSDarts - All rights reserved - 2026
+        </p>
+    </div>
+  </body>
+</html>
